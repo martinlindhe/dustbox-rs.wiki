@@ -1,0 +1,2 @@
+- [OSDev.org](wiki.osdev.org/) - hardware details
+- [IBM 51xx PC Family Computers](http://minuszerodegrees.net/) - IBM hardware manuals
