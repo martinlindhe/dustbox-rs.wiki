@@ -1,3 +1,3 @@
 - [OSDev.org](https://wiki.osdev.org/) - hardware details
-- [Ralf Brown's Interrupt List](http://www.ctyme.com/rbrown.htm)
+- [Ralf Brown's Interrupt List](http://www.ctyme.com/rbrown.htm) - interrupts, i/o ports
 - [IBM 51xx PC Family Computers](http://minuszerodegrees.net/) - IBM hardware manuals
