@@ -1,2 +1,3 @@
-- [OSDev.org](wiki.osdev.org/) - hardware details
+- [OSDev.org](https://wiki.osdev.org/) - hardware details
+- [Ralf Brown's Interrupt List](http://www.ctyme.com/rbrown.htm)
 - [IBM 51xx PC Family Computers](http://minuszerodegrees.net/) - IBM hardware manuals
