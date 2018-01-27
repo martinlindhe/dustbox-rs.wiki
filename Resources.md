@@ -1,3 +1,4 @@
 - [OSDev.org](https://wiki.osdev.org/) - hardware details
+- [DOS Game Modding Wiki!](http://www.shikadi.net/moddingwiki/Main_Page)
 - [Ralf Brown's Interrupt List](http://www.ctyme.com/rbrown.htm) - interrupts, i/o ports
 - [IBM 51xx PC Family Computers](http://minuszerodegrees.net/) - IBM hardware manuals
