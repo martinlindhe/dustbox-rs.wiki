@@ -1,4 +1,5 @@
 - [OSDev.org](https://wiki.osdev.org/) - hardware details
 - [DOS Game Modding Wiki](http://www.shikadi.net/moddingwiki/Main_Page)
 - [Ralf Brown's Interrupt List](http://www.ctyme.com/rbrown.htm) - interrupts, i/o ports
+- [Guide: VGA mode 13h graphics](http://www.delorie.com/djgpp/doc/ug/graphics/vga.html)
 - [IBM 51xx PC Family Computers](http://minuszerodegrees.net/) - IBM hardware manuals
